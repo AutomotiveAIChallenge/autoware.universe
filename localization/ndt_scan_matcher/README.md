@@ -237,7 +237,7 @@ Here is a split PCD map for `sample-map-rosbag` from Autoware tutorial: [`sample
 ### Abstract
 
 This is a function that using de-grounded LiDAR scan estimate scan matching score.This score can more accurately reflect the current localization performance.
-[related issue](https://github.com/autowarefoundation/autoware.universe/issues/2044).
+[related issue](https://github.com/autowarefoundation/autoware_universe/issues/2044).
 
 ### Parameters
 

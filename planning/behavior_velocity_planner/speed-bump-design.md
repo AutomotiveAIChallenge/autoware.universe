@@ -5,7 +5,7 @@
 This module plans the velocity of the related part of the path in case there is speed bump
 regulatory element referring to it.
 
-![speed_bump_design.svg](docs%2Fspeed_bump%2Fspeed_bump_design.svg)
+![speed_bump_design.svg](docs/speed_bump/speed_bump_design.svg)
 
 ### Activation Timing
 
@@ -49,7 +49,7 @@ is being used.
 - If `slow_start_point` or `slow_end_point` can not be inserted with given/calculated offset values
   check if any path point can be virtually assigned as `slow_start_point` or `slow_end_point`
 
-![speed_bump_scenarios.svg](docs%2Fspeed_bump%2Fspeed_bump_scenarios.svg)
+![speed_bump_scenarios.svg](docs/speed_bump/speed_bump_scenarios.svg)
 
 - Assign `slow_down_speed` to the path points between `slow_start_point` or `slow_end_point`
 
