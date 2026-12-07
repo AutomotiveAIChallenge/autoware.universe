@@ -23,6 +23,13 @@ jobs:
             container: ghcr.io/automotiveaichallenge/autoware-universe:humble-latest
             build-depends-repos: build_depends.repos
     steps:
+      # The AutomotiveAIChallenge image still registers the AutonomouStuff apt and rosdep
+      # sources, which now return 403 and make `apt-get update` fail.
+      - name: Remove AutonomouStuff apt and rosdep sources
+        run: |
+          sudo rm -f /etc/apt/sources.list.d/autonomoustuff-public.list
+          sudo rm -f /etc/ros/rosdep/sources.list.d/40-autonomoustuff-public-*.list
+
       - name: Check out repository
         uses: actions/checkout@v3
 
