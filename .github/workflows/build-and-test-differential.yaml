@@ -14,10 +14,9 @@ jobs:
           - humble
         container-suffix:
           - ""
-          - -cuda
         include:
           - rosdistro: humble
-            container: ghcr.io/autowarefoundation/autoware-universe:humble-latest
+            container: ghcr.io/automotiveaichallenge/autoware-universe:humble-latest
             build-depends-repos: build_depends.repos
     steps:
       - name: Check out repository
@@ -60,7 +59,7 @@ jobs:
 
   clang-tidy-differential:
     runs-on: ubuntu-latest
-    container: ghcr.io/autowarefoundation/autoware-universe:humble-latest-cuda
+    container: ghcr.io/automotiveaichallenge/autoware-universe:humble-latest
     needs: build-and-test-differential
     steps:
       - name: Check out repository
